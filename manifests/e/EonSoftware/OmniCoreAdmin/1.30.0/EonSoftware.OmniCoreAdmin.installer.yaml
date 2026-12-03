@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.9.0.schema.json
+PackageIdentifier: EonSoftware.OmniCoreAdmin
+PackageVersion: '1.30.0'
+InstallerType: wix
+Scope: machine
+InstallModes:
+  - interactive
+  - silent
+  - silentWithProgress
+UpgradeBehavior: install
+MinimumOSVersion: 10.0.17763.0
+Installers:
+  - Architecture: x64
+    InstallerUrl: 'https://github.com/eonsoftwareza/OmniCoreAdminReleases/releases/download/admin-v1.30.0/OmniCore.Admin-1.30.0-x64.msi'
+    InstallerSha256: '15E72C9E908BE1F85650581428A15EC528182C418482CF1266CB7BF47CB95641'
+    ProductCode: '{39915E71-6BE7-4D7B-96EC-07A36874E9E4}'
+    AppsAndFeaturesEntries:
+      - DisplayName: OmniCore Admin
+        Publisher: eOn Software
+        UpgradeCode: '{C1D99538-B4E9-4DD1-B1DA-06E9BFAED0F3}'
+ManifestType: installer
+ManifestVersion: 1.9.0
